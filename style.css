@@ -1,0 +1,46 @@
+.top-image {
+    background-image: url("images/music-background.jpg");
+    background-size: contain;
+}
+
+.font-color {
+    color: rgb(255, 255, 255);
+    -webkit-text-stroke: .3px black;
+    font-weight: 400;
+}
+
+.description {
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    -webkit-text-stroke: .4px rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+.button-shape {
+    border-radius: 25px;
+    background-color: orange;
+    border: none;
+}
+
+.button-shape:hover {
+    background-color: rgb(161, 105, 0);
+}
+
+.music {
+    height: 400px;
+}
+
+.clarinet {
+    height: 335px;
+}
+
+.btn {
+    width: 310px;
+    margin-left: 10px;
+    background-color: rgb(118, 135, 118);
+    color: white;
+}
+
+.btn:hover {
+    background-color: rgb(129, 161, 129);
+}
